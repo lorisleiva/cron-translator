@@ -89,6 +89,7 @@ class CronTranslatorTest extends TestCase
         $this->assertCronTranslateTo('Twice every 5 hours', '0 1,2/5 * * *');
         $this->assertCronTranslateTo('Every minute 2 hours out of 5', '* 1,2/5 * * *');
         $this->assertCronTranslateTo('Every day every 4 months at 12:00am', '0 0 * */4 *');
+        $this->assertCronTranslateTo('Every day 3 months out of 5 at 12:00am', '0 0 * 1-3/5 *');
     }
 
     /** @test */

@@ -41,7 +41,7 @@ class MonthsField extends Field
         if ($this->getCount() > 1) {
             return $this->lang('months.multiple_per_increment', [
                 'count' => $this->getCount(),
-                'increment' => $this->getCount(),
+                'increment' => $this->getIncrement(),
             ]);
         }
 
